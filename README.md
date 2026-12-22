@@ -60,6 +60,14 @@ Standalone Windows desktop utility for customizing **PLCnext Engineer** visual t
 
 ## Changelog
 
+### v0.1.1-alpha (2026-12-22)
+
+#### Features & Improvements
+- add white Phoenix Contact logo for dark themes and CVD-safe status pills (`60b527b`)
+
+#### Bug Fixes
+- unify UI/table dividers, status pill text contrast, and PROFINET filter column borders (`eb04b81`)
+
 ### v0.1.0-alpha (2026-12-21)
 
 #### Features & Improvements

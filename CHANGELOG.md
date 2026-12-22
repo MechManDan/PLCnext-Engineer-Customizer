@@ -4,6 +4,16 @@ All notable changes to **PLCnext Engineer Customizer** are documented in this fi
 Entries are automatically generated from Conventional Commit messages (`feat:` and `fix:`) on each release.
 
 <!-- CHANGELOG_ENTRIES_START -->
+<!-- VERSION_START:v0.1.1-alpha -->
+### v0.1.1-alpha (2026-12-22)
+
+#### Features & Improvements
+- add white Phoenix Contact logo for dark themes and CVD-safe status pills (`60b527b`)
+
+#### Bug Fixes
+- unify UI/table dividers, status pill text contrast, and PROFINET filter column borders (`eb04b81`)
+<!-- VERSION_END:v0.1.1-alpha -->
+
 <!-- VERSION_START:v0.1.0-alpha -->
 ### v0.1.0-alpha (2026-12-21)
 
